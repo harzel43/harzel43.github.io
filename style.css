@@ -1,0 +1,466 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    --bg: #080f1e;
+    --surface: #101c30;
+    --card: #12223a;
+    --text: #eaf2ff;
+    --muted: #9aacc5;
+    --blue: #28a9ff;
+    --cyan: #39e0d0;
+    --border: #223650;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    transition: 0.3s;
+}
+
+body.light {
+    --bg: #f3f7fc;
+    --surface: #ffffff;
+    --card: #e8f1fb;
+    --text: #12243b;
+    --muted: #52657d;
+    --blue: #087ac5;
+    --cyan: #008f8a;
+    --border: #d1deec;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font: 700 30px 'Space Grotesk', sans-serif;
+    color: var(--text);
+}
+
+.logo span, .section-title span, .hero h1 span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+.theme-btn, .menu-toggle {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hero {
+    min-height: 650px;
+    max-width: 1150px;
+    margin: auto;
+    padding: 100px 25px;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.eyebrow {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font: 700 clamp(38px, 6vw, 62px) 'Space Grotesk', sans-serif;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 20px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 22px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--blue);
+    color: #fff;
+}
+
+.secondary {
+    border: 1px solid var(--blue);
+    color: var(--blue);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+.terminal {
+    background: #050b14;
+    border: 1px solid #1f3a55;
+    padding: 18px;
+    border-radius: 10px;
+    font-family: monospace;
+    font-size: 12px;
+    color: #d5e8ff;
+    overflow-wrap: anywhere;
+}
+
+.green {
+    color: #43e69c;
+}
+
+.hero-visual {
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.shield {
+    width: 170px;
+    height: 190px;
+    display: grid;
+    place-items: center;
+    font-size: 110px;
+    color: var(--blue);
+    text-shadow: 0 0 35px var(--blue);
+    z-index: 2;
+}
+
+.orbit {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border: 1px solid var(--blue);
+    border-radius: 50%;
+    opacity: 0.25;
+}
+
+.orbit-two {
+    width: 340px;
+    height: 340px;
+    border-color: var(--cyan);
+}
+
+.hero-visual p {
+    color: var(--cyan);
+    font-size: 10px;
+    letter-spacing: 2px;
+    z-index: 2;
+}
+
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 90px 25px;
+}
+
+.section-title {
+    font: 700 36px 'Space Grotesk', sans-serif;
+    margin-bottom: 35px;
+}
+
+.about-card {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 35px;
+    padding: 35px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.about-card h3 {
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: var(--muted);
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.about-details {
+    background: var(--card);
+    padding: 22px;
+    border-radius: 10px;
+}
+
+.about-details strong {
+    color: var(--blue);
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card, .project-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.skill-card:hover, .project-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-5px);
+}
+
+.skill-card span, .project-icon {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.skill-card h3, .project-card h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.skill-card p, .project-card p, .section-intro {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.filter {
+    padding: 9px 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.filter.active {
+    background: var(--blue);
+    color: white;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--cyan);
+    font-size: 11px;
+    background: var(--card);
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.project-note {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.objective {
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 50px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.objective p:last-child {
+    color: var(--muted);
+    max-width: 700px;
+}
+
+.contact-form {
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.contact-form label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    outline: none;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    border-color: var(--blue);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+#formStatus {
+    font-size: 13px;
+    color: var(--cyan);
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@media (max-width: 750px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+        margin-right: 10px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 65px;
+    }
+
+    .hero-visual {
+        min-height: 260px;
+    }
+
+    .about-card {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid, .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 65px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid, .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .objective {
+        padding: 30px;
+    }
+}
